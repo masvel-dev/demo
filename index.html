@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <link rel="icon" href="img/favicon.ico" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css" 
+    integrity="sha512-SzlrxWUlpfuzQ+pcUCosxcglQRNAq/DZjVsC0lE40xsADsfeQoEypE+enwcOiGjk/bSuGGKHEyjSoQ1zVisanQ==" 
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" type="text/css" href="css/fontello.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" type="text/css" href="css/base.css">
+  <link rel="stylesheet" type="text/css" href="css/pages-fix.css">
+  <link rel="stylesheet" type="text/css" href="css/components.css">
+  <link rel="stylesheet" type="text/css" href="css/style.css">
+</head>
+<body>
+
+<div class="loader" id="loader"></div>
+
+<header class="header style-2" id="header">
+  <div class="container-fluid">
+    <div class="content d-flex justify-between">
+      <div class="d-flex align-center">
+        <div class="img-wrap logo">
+          <a href="/">
+            <img class="img-1" src="img/logo.png" alt="">
+            <img class="img-2" src="img/logo-white.png" alt="">
+          </a>
+        </div>
+      </div>
+      <div class="backdrop"></div>
+      <div class="nav d-flex align-center" style="--gap: 25px 0;">
+        <div class="close-nav"></div>
+        <ul class="d-flex" style="--gap: 5px 25px;">
+          <li class="active"><a href="/">Home</a></li>
+          <li><a href="#ebooks" class="anchor">Ebooks</a></li>
+          <li><a href="#tarifs" class="anchor">Prices</a></li>
+          <li><a href="#contact" class="anchor">Contact</a></li>
+          <li><a href="#">Subscription</a></li>
+          <li><a class="button" href="#">Login</a></li>
+        </ul>
+      </div>
+      <div class="hamburger-wrap d-flex align-center">
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <div class="bg-image" style="background-image: url('img/bg-overlay15.png')">
+    <section class="section-1" id="home">
+      <div class="content">
+        <div class="swiper" id="homeSlider">
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <div class="d-flex columns-2 large-right align-center">
+                <div class="item item-text">
+                  <div class="container-fluid">
+                    <div class="context">
+                      <div class="text-wrap">
+                        <h5>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dolores alias rerum deleniti laudantium aliquam delectus recusandae minima asperiores officia. Voluptatibus.</h5>
+                      </div>
+                      <div class="btn-wrap">
+                        <a href="#about" class="link anchor">Learn More</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="item item-img">
+                  <div class="img-wrap">
+                    <img src="img/255_1-1-copyright.jpg" alt="">
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="d-flex columns-2 large-right align-center">
+                <div class="item item-text">
+                  <div class="container-fluid">
+                    <div class="context">
+                      <div class="text-wrap">
+                        <h5>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto vero eum dicta nihil. Possimus saepe ullam autem, optio atque est incidunt iste quasi eos at.</h5>
+                      </div>
+                      <div class="btn-wrap">
+                        <a href="#about" class="link anchor">Learn More</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="item item-img">
+                  <div class="img-wrap">
+                    <img src="img/255_1-2-copyright.jpg" alt="">
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="d-flex columns-2 large-right align-center">
+                <div class="item item-text">
+                  <div class="container-fluid">
+                    <div class="context">
+                      <div class="text-wrap">
+                        <h5>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Tempore fugit commodi amet non, quasi quas nobis eaque nulla odio at iste alias?</h5>
+                      </div>
+                      <div class="btn-wrap">
+                        <a href="#about" class="link anchor">Learn More</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="item item-img">
+                  <div class="img-wrap">
+                    <img src="img/255_1-3-copyright.jpg" alt="">
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+          <div class="swiper-navigation">
+            <div class="swiper-button-prev">
+              <svg width="100%" height="100%" viewBox="0 0 48 26" fill="none" xmlns="http://www.w3.org/2000/svg" style="touch-action: manipulation;">
+                <path d="M12.942 0L15.042 2.1L5.688 11.454H47.188V14.427H5.691L15.045 23.781L12.945 25.881L0 12.942L12.942 0Z" fill="#FEFDFD" style="touch-action: manipulation;"></path>
+              </svg>
+            </div>
+            <div class="swiper-button-next">
+              <svg width="100%" height="100%" viewBox="0 0 48 26" fill="none" xmlns="http://www.w3.org/2000/svg" style="touch-action: manipulation;">
+                <path d="M34.247 0L32.147 2.1L41.501 11.454H0V14.427H41.5L32.146 23.781L34.246 25.881L47.19 12.942L34.247 0Z" fill="#FEFDFD" style="touch-action: manipulation;"></path>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-2 pt-80 pb-80">
+      <div class="container-theme">
+        <div class="text-wrap">
+          <span class="text"><span class="text-grey">Lorem ipsum</span> <span class="text-white">dolor sit.</span></span>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="bg-image overlay" id="about" style="
+    --overlay-bg: var(--black-color);
+    --overlay-opacity: .94;
+    background-image: url('img/bg-overlay01.jpg');
+  ">
+    <section-single
+      data-pt="100"
+      data-theme="dark"
+      data-image="img/image02-copyright.jpg"
+      data-reverse="true"
+      data-btn-text="Learn More"
+      data-btn-link="#what-we-do">
+      <h6>About Us</h6>
+      <h2>Lorem ipsum dolor sit amet consectetur.</h2>
+      <p style="--space-20: 25px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Est alias illum recusandae fuga iure? Magnam, aperiam sit quae, voluptas veritatis officiis quibusdam illum ut quasi possimus temporibus corrupti modi praesentium et iure expedita libero beatae saepe! Autem laborum itaque ut.</p>
+      <h3><span style="color: #B5B7B7;">01.</span> Lorem ipsum dolor sit amet.</h3>
+      <hr />
+      <h3><span style="color: #B5B7B7;">02.</span> Lorem ipsum dolor sit.</h3>
+    </section-single>
+
+    <section-multiple
+      data-section="3"
+      data-pt="100"
+      data-pb="100"
+      data-theme="dark"
+      data-subtitle="Our Solutions"
+      data-title="Lorem ipsum dolor sit, amet consectetur adipisicing elit."
+      data-columns="4"
+      data-gap="50"
+      data-type="icon"
+      data-items='[
+        {
+          "icon": "icon-strategy",
+          "title": "Lorem, ipsum.",
+          "description": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nihil nemo magni fugit officia porro doloribus iure, similique, facilis impedit reprehenderit quos possimus? Incidunt, sequi consectetur."
+        },
+        {
+          "icon": "icon-meeting",
+          "title": "Lorem, ipsum.",
+          "description": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nihil nemo magni fugit officia porro doloribus iure, similique, facilis impedit reprehenderit quos possimus? Incidunt, sequi consectetur."
+        },
+        {
+          "icon": "icon-question",
+          "title": "Lorem, ipsum.",
+          "description": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nihil nemo magni fugit officia porro doloribus iure, similique, facilis impedit reprehenderit quos possimus? Incidunt, sequi consectetur."
+        },
+        {
+          "icon": "icon-networking",
+          "title": "Lorem, ipsum.",
+          "description": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nihil nemo magni fugit officia porro doloribus iure, similique, facilis impedit reprehenderit quos possimus? Incidunt, sequi consectetur."
+        }
+      ]'></section-multiple>
+  </div>
+
+  <section class="section-4 light pt-100" id="what-we-do">
+    <div class="container">
+      <div class="content d-flex columns-2">
+        <div class="item">
+          <div class="text-wrap mb-50">
+            <h6>What We Do</h6>
+            <h2>Lorem ipsum dolor sit amet consectetur adipisicing elit.</h2>
+          </div>
+          <div class="img-wrap img-1 pl-100">
+            <img src="img/image04-copyright.jpg" alt="">
+          </div>
+        </div>
+        <div class="item pl-100">
+          <div class="img-wrap img-2 mb-50">
+            <img src="img/image03-copyright.jpg" alt="">
+          </div>
+          <div class="text-wrap">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem ipsum quibusdam veritatis praesentium dolores molestiae cupiditate possimus animi quos, ex labore odio voluptas dolore debitis quasi consequuntur reiciendis nulla similique voluptatem neque corporis laborum, suscipit inventore officia! Voluptates, ab aliquam?</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-5 pt-120 pb-120">
+    <div class="container-fluid">
+      <div class="content d-grid columns-4 gap-50">
+
+        <div class="item">
+          <div class="counter">
+            <span>98</span>
+          </div>
+          <h5>Lorem, ipsum.</h5>
+        </div>
+
+        <div class="item">
+          <div class="counter">
+            <span>4k</span>
+          </div>
+          <h5>Lorem, ipsum.</h5>
+        </div>
+
+        <div class="item">
+          <div class="counter">
+            <span>10</span>
+          </div>
+          <h5>Lorem, ipsum.</h5>
+        </div>
+
+        <div class="item">
+          <div class="counter">
+            <span>15</span>
+          </div>
+          <h5>Lorem, ipsum.</h5>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section-single
+    data-pt="100"
+    data-pb="100"
+    data-bg="#eff1ef"
+    data-image="img/marcos-paulo-prado-_1QHEfxpWKM-unsplash.jpg"
+    data-reverse="true">
+    <h6>Lorem ipsum dolor sit.</h6>
+    <h2>Lorem ipsum dolor sit amet.</h2>
+    <p class="title"><i class="fa fa-check"></i> <span class="text-black">Lorem ipsum dolor sit.</span></p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum molestias veniam hic at odit.</p>
+    <p class="title"><i class="fa fa-check"></i> <span class="text-black">Lorem ipsum dolor sit.</span></p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum molestias veniam hic at odit.</p>
+    <p class="title"><i class="fa fa-check"></i> <span class="text-black">Lorem ipsum dolor sit.</span></p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum molestias veniam hic at odit.</p>
+    <p class="title"><i class="fa fa-check"></i> <span class="text-black">Lorem ipsum dolor sit.</span></p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum molestias veniam hic at odit.</p>
+    <p class="title"><i class="fa fa-check"></i> <span class="text-black">Lorem ipsum dolor sit.</span></p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum molestias veniam hic at odit.</p>
+  </section-single>
+
+  <section-single
+    data-pt="100"
+    data-image="img/vitaly-gariev-1hHv-8Ki378-unsplash.jpg">
+    <h6>Lorem ipsum dolor sit.</h6>
+    <h2>Lorem ipsum dolor sit amet consectetur.</h2>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Beatae assumenda molestias eius illo inventore! Adipisci corporis magni necessitatibus fugit placeat incidunt quo eveniet repellat quidem velit! Quos earum, dolore at placeat magni cumque facilis, ex reprehenderit harum necessitatibus nihil? Dolores ipsam nam voluptate qui id ea ut, rerum similique nisi vitae quam magnam tenetur iste accusantium natus deleniti numquam repellendus porro blanditiis nostrum accusamus mollitia veniam. Dicta vitae nesciunt provident!</p>
+  </section-single>
+
+  <section-single
+    data-pt="100"
+    data-image="img/vitaly-gariev-Dj0dQpaS9gM-unsplash.jpg"
+    data-reverse="true">
+    <h6>Lorem ipsum dolor sit.</h6>
+    <h2>Lorem ipsum dolor sit amet consectetur.</h2>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Beatae assumenda molestias eius illo inventore! Adipisci corporis magni necessitatibus fugit placeat incidunt quo eveniet repellat quidem velit! Quos earum, dolore at placeat magni cumque facilis, ex reprehenderit harum necessitatibus nihil? Dolores ipsam nam voluptate qui id ea ut, rerum similique nisi vitae quam magnam tenetur iste accusantium natus deleniti numquam repellendus porro blanditiis nostrum accusamus mollitia veniam. Dicta vitae nesciunt provident!</p>
+  </section-single>
+
+  <section-single
+    data-pt="100"
+    data-pb="100"
+    data-image="img/vitaly-gariev-NPJc6EymrtQ-unsplash.jpg"
+    data-btn-text="Get Started"
+    data-btn-link="#tarifs">
+    <h6>Lorem ipsum dolor sit.</h6>
+    <h2>Lorem ipsum dolor sit amet consectetur.</h2>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Beatae assumenda molestias eius illo inventore! Adipisci corporis magni necessitatibus fugit placeat incidunt quo eveniet repellat quidem velit! Quos earum, dolore at placeat magni cumque facilis, ex reprehenderit harum necessitatibus nihil? Dolores ipsam nam voluptate qui id ea ut, rerum similique nisi vitae quam magnam tenetur iste accusantium natus deleniti numquam repellendus porro blanditiis nostrum accusamus mollitia veniam. Dicta vitae nesciunt provident!</p>
+  </section-single>
+
+  <section class="section-6 pt-100 pb-100 light" id="ebooks">
+    <div class="container">
+      <div class="content">
+        <div class="d-flex justify-center mb-50">
+          <div class="text-wrap text-center mw-930">
+            <h6>Lorem ipsum dolor sit.</h6>
+            <h2>Lorem ipsum dolor sit amet consectetur.</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit, excepturi.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="swiper" id="ebooksSlider">
+      <div class="swiper-wrapper">
+
+        <div class="item swiper-slide">
+          <div class="img-wrap">
+            <img src="img/Tree-Book-Cover-Design.png" alt="">
+          </div>
+        </div>
+        <div class="item swiper-slide">
+          <div class="img-wrap">
+            <img src="img/Tree-Book-Cover-Design.png" alt="">
+          </div>
+        </div>
+        <div class="item swiper-slide">
+          <div class="img-wrap">
+            <img src="img/Tree-Book-Cover-Design.png" alt="">
+          </div>
+        </div>
+
+      </div>
+      <div class="swiper-pagination"></div>
+    </div>
+  </section>
+
+  <section-single
+    data-pt="100"
+    data-image="img/christina-wocintechchat-com-mxOdUd1BQIM-unsplash.jpg">
+    <h6>Lorem ipsum dolor sit.</h6>
+    <h2>Lorem ipsum dolor sit amet consectetur.</h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Culpa obcaecati perferendis odit. Aperiam magnam, libero, quia facilis consequatur cum labore quod dolore in ex eius?</p>
+    <p>Lorem ipsum dolor sit amet.</p>
+    <ul class="disc">
+      <li>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</li>
+      <li>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</li>
+      <li>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</li>
+      <li>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</li>
+    </ul>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto eos molestias, quam, veritatis error in, quia delectus amet perspiciatis aspernatur eius at vero reprehenderit temporibus. Sunt sit cupiditate aperiam laborum!</p>
+  </section-single>
+
+  <section-single
+    data-pt="100"
+    data-image="img/christina-wocintechchat-com-YCrgxs3e9lY-unsplash.jpg"
+    data-img-pos="15% center"
+    data-reverse="true">
+    <h6>Lorem ipsum dolor sit.</h6>
+    <h2>Lorem ipsum dolor sit amet consectetur.</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Facere ipsum, repellat eaque voluptatem, culpa unde fugiat voluptates accusantium animi ea, id numquam et neque! Nihil laboriosam nesciunt optio autem aperiam?</p>
+    <p>Lorem ipsum dolor sit amet.</p>
+    <ul class="disc">
+      <li>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</li>
+      <li>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</li>
+      <li>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</li>
+      <li>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</li>
+    </ul>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor perspiciatis eos quas at hic iste? Blanditiis qui dolore veritatis voluptatibus alias asperiores dignissimos nostrum, autem beatae animi dicta quibusdam ipsum.</p>
+  </section-single>
+
+  <section class="section-7 light pt-100 pb-100" id="tarifs">
+    <div class="container">
+      <div class="content">
+        <div class="d-flex justify-center mb-50">
+          <div class="text-wrap text-center mw-930">
+            <h6>Pricing Plans</h6>
+            <h2>Lorem ipsum dolor sit amet consectetur.</h2>
+          </div>
+        </div>
+        <div class="context d-flex columns-3 justify-center gap-30" data-info='{
+          "textMonth": "Per Month",
+          "textButton": "Get Now"
+        }'>
+        
+          <div class="col-lg-4 col-sm-6 price-item">
+            <div class="price-item__box">
+              <div class="price-item__name">
+                <span>Basic</span>
+              </div>
+              <div class="price-item__price">
+                <span><span class="price-item__currency">&euro;</span>10.00</span>
+              </div>
+              <ul class="disc price-item__description">
+                <li>Lorem ipsum dolor sit amet.</li>
+                <li>Lorem ipsum dolor sit amet.</li>
+                <li>Lorem ipsum dolor sit amet.</li>
+                <li>Lorem ipsum dolor sit amet.</li>
+              </ul>
+              <div class="price-item__button-wrapper">
+                <a class="button" href="#">Order Now</a>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col-lg-4 col-sm-6 price-item">
+            <div class="price-item__box">
+              <div class="price-item__name">
+                <span>Standard</span>
+              </div>
+              <div class="price-item__price">
+                <span><span class="price-item__currency">&euro;</span>20.00</span>
+              </div>
+              <ul class="disc price-item__description">
+                <li>Lorem ipsum dolor sit amet.</li>
+                <li>Lorem ipsum dolor sit amet.</li>
+                <li>Lorem ipsum dolor sit amet.</li>
+                <li>Lorem ipsum dolor sit amet.</li>
+              </ul>
+              <div class="price-item__button-wrapper">
+                <a class="button" href="#">Order Now</a>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col-lg-4 col-sm-6 price-item">
+            <div class="price-item__box">
+              <div class="price-item__name">
+                <span>Premium</span>
+              </div>
+              <div class="price-item__price">
+                <span><span class="price-item__currency">&euro;</span>30.00</span>
+              </div>
+              <ul class="disc price-item__description">
+                <li>Lorem ipsum dolor sit amet.</li>
+                <li>Lorem ipsum dolor sit amet.</li>
+                <li>Lorem ipsum dolor sit amet.</li>
+                <li>Lorem ipsum dolor sit amet.</li>
+              </ul>
+              <div class="price-item__button-wrapper">
+                <a class="button" href="#">Order Now</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-8 pt-100" id="testimonials">
+    <div class="container">
+      <div class="content">
+        <div class="d-flex justify-center mb-50">
+          <div class="text-wrap text-center mw-930">
+            <h6>Our Customers Review</h6>
+            <h2>Lorem ipsum dolor sit amet.</h2>
+          </div>
+        </div>
+        <div class="swiper" id="testimonialsSlider">
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <div class="icon-wrap">
+                <i class="icon-quote-1"></i>
+              </div>
+              <div class="text-wrap">
+                <p class="text-black big">Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae vel nostrum dicta tenetur ipsum numquam omnis esse dolor nihil veritatis.</p>
+              </div>
+              <div class="d-flex align-center gap-15 mt-25">
+                <div class="img-wrap">
+                  <img src="img/testimonial-image1-copyright-120x120.jpg" alt="">
+                </div>
+                <div class="text-wrap">
+                  <p class="text-black big strong mb-0">Kopan.dev</p>
+                  <p class="small">Developer</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="icon-wrap">
+                <i class="icon-quote-1"></i>
+              </div>
+              <div class="text-wrap">
+                <p class="text-black big">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Impedit aspernatur quam, iste molestias ipsum voluptate qui reiciendis voluptatem vel dolorum.</p>
+              </div>
+              <div class="d-flex align-center gap-15 mt-25">
+                <div class="img-wrap">
+                  <img src="img/testimonial-image2-copyright-120x120.jpg" alt="">
+                </div>
+                <div class="text-wrap">
+                  <p class="text-black big strong mb-0">Kopan.dev</p>
+                  <p class="small">Developer</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="icon-wrap">
+                <i class="icon-quote-1"></i>
+              </div>
+              <div class="text-wrap">
+                <p class="text-black big">Lorem ipsum dolor sit amet consectetur adipisicing elit. Adipisci voluptates ex error in tempora eaque aspernatur facilis itaque libero sint.</p>
+              </div>
+              <div class="d-flex align-center gap-15 mt-25">
+                <div class="img-wrap">
+                  <img src="img/testimonial-image3-copyright-120x120.jpg" alt="">
+                </div>
+                <div class="text-wrap">
+                  <p class="text-black big strong mb-0">Kopan.dev</p>
+                  <p class="small">Developer</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="line pt-80" style="background-color: #eff1ef;">
+    <div class="content d-flex">
+      <div class="context d-flex align-center h-100">
+
+        <div class="item">
+          <div class="text-wrap">
+            <span>Lorem ipsum dolor sit.</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <section class="section-9 section-single reverse light pt-80" id="faq">
+    <div class="container">
+      <div class="content d-flex columns-2 align-center">
+        <div class="item item-text">
+          <div class="text-wrap mb-50">
+            <h6>Questions & Answers</h6>
+            <h2>Lorem ipsum dolor sit amet consectetur.</h2>
+          </div>
+          <div class="context accordion-container">
+
+            <div class="accordion">
+              <div class="accordion-title">
+                <div class="text-wrap">
+                  <h5>Lorem ipsum dolor sit amet consectetur.</h5>
+                </div>
+                <div class="icon-wrap">
+                  <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 19.9 19.9" style="enable-background:new 0 0 19.9 19.9;" xml:space="preserve"><path d="M18,8.8l-5-5 c-0.3-0.3-0.8-0.3-1.1,0c-0.3,0.3-0.3,0.8,0,1.1l3.6,3.6H2.4C2,8.6,1.6,8.9,1.6,9.4c0,0.4,0.3,0.8,0.8,0.8h13.2L12,13.8 c-0.3,0.3-0.3,0.8,0,1.1c0.3,0.3,0.8,0.3,1.1,0l5-5C18.3,9.6,18.3,9.1,18,8.8z"></path></svg>
+                </div>
+              </div>
+              <div class="accordion-description">
+                <div class="accordion-content">
+                  <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Accusamus, earum. Sapiente quae necessitatibus harum, eos asperiores fugiat, maxime ex illo deserunt, delectus nulla provident ad eum iste magni quo quod.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion">
+              <div class="accordion-title">
+                <div class="text-wrap">
+                  <h5>Lorem ipsum dolor sit amet consectetur.</h5>
+                </div>
+                <div class="icon-wrap">
+                  <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 19.9 19.9" style="enable-background:new 0 0 19.9 19.9;" xml:space="preserve"><path d="M18,8.8l-5-5 c-0.3-0.3-0.8-0.3-1.1,0c-0.3,0.3-0.3,0.8,0,1.1l3.6,3.6H2.4C2,8.6,1.6,8.9,1.6,9.4c0,0.4,0.3,0.8,0.8,0.8h13.2L12,13.8 c-0.3,0.3-0.3,0.8,0,1.1c0.3,0.3,0.8,0.3,1.1,0l5-5C18.3,9.6,18.3,9.1,18,8.8z"></path></svg>
+                </div>
+              </div>
+              <div class="accordion-description">
+                <div class="accordion-content">
+                  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus, itaque. Laudantium, corrupti repudiandae. Corrupti error animi sunt architecto esse odit magni blanditiis itaque doloremque est. Ducimus est exercitationem accusantium repellat.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion">
+              <div class="accordion-title">
+                <div class="text-wrap">
+                  <h5>Lorem ipsum dolor sit amet consectetur.</h5>
+                </div>
+                <div class="icon-wrap">
+                  <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 19.9 19.9" style="enable-background:new 0 0 19.9 19.9;" xml:space="preserve"><path d="M18,8.8l-5-5 c-0.3-0.3-0.8-0.3-1.1,0c-0.3,0.3-0.3,0.8,0,1.1l3.6,3.6H2.4C2,8.6,1.6,8.9,1.6,9.4c0,0.4,0.3,0.8,0.8,0.8h13.2L12,13.8 c-0.3,0.3-0.3,0.8,0,1.1c0.3,0.3,0.8,0.3,1.1,0l5-5C18.3,9.6,18.3,9.1,18,8.8z"></path></svg>
+                </div>
+              </div>
+              <div class="accordion-description">
+                <div class="accordion-content">
+                  <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptatem est tempore, non dolores magnam assumenda! Consequatur natus, placeat ut quo ad illum magnam incidunt ratione, doloribus pariatur quisquam quod ab.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion">
+              <div class="accordion-title">
+                <div class="text-wrap">
+                  <h5>Lorem ipsum dolor sit amet consectetur.</h5>
+                </div>
+                <div class="icon-wrap">
+                  <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 19.9 19.9" style="enable-background:new 0 0 19.9 19.9;" xml:space="preserve"><path d="M18,8.8l-5-5 c-0.3-0.3-0.8-0.3-1.1,0c-0.3,0.3-0.3,0.8,0,1.1l3.6,3.6H2.4C2,8.6,1.6,8.9,1.6,9.4c0,0.4,0.3,0.8,0.8,0.8h13.2L12,13.8 c-0.3,0.3-0.3,0.8,0,1.1c0.3,0.3,0.8,0.3,1.1,0l5-5C18.3,9.6,18.3,9.1,18,8.8z"></path></svg>
+                </div>
+              </div>
+              <div class="accordion-description">
+                <div class="accordion-content">
+                  <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Enim, commodi quidem! Distinctio vel vitae reprehenderit non earum, accusamus architecto sed quia commodi quo quae numquam neque animi similique tempora magni!</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <div class="item item-img">
+          <div class="bg-image" style="background-image: url('img/image01-copyright.jpg');"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-10 light pt-100 pb-100" id="contact">
+    <div class="container">
+      <div class="content d-flex columns-2">
+        <div class="item pr-100">
+          <div class="text-wrap">
+            <h6>Contact Us</h6>
+            <h2>Lorem ipsum dolor sit amet consectetur.</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt, sequi est labore quidem esse provident impedit adipisci blanditiis iure minima!</p>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Voluptatum tempora laborum similique molestias cupiditate, reiciendis iste nemo repellat ipsum veniam!</p>
+          </div>
+        </div>
+        <div class="item">
+          <div class="form-wrap context" data-info='{
+            "textButton": "Get In Touch"
+          }'>
+
+            <div class="contact-box">
+              <form class="new-validate" data-validate="index" id="contact-form">
+                <div class="new-validate__line new-validate__name">
+                  <label for="name">Name <span>*</span></label>
+                  <input type="text" id="name" name="name" class="required minLength-2">
+                </div>
+                <div class="new-validate__line new-validate__email">
+                  <label for="email">Email <span>*</span></label>
+                  <input type="email" id="email" name="email" class="required email">
+                </div>
+                <div class="new-validate__line new-validate__subject">
+                  <label for="subject">Subject</label>
+                  <input type="text" id="subject" name="subject">
+                </div>
+                <div class="new-validate__line new-validate__message">
+                  <label for="message">Message <span>*</span></label>
+                  <textarea id="message" name="message" class="required minLength-3"></textarea>
+                </div>
+                <div class="new-validate__line new-validate__btn col-md-12 col-xs-12 col-sm-12 col-lg-12">
+                  <button type="submit" class="btn-site">Send message</button>
+                </div>
+              </form>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer dark bg-image overlay" id="footer" style="background-image: url('img/bg-overlay13.jpg')">
+	<div class="container-fluid">
+		<div class="content">
+			<div class="content-top d-flex columns-2 gap-50">
+
+				<div class="item pr-100">
+					<div class="text-wrap">
+            <h2>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolore voluptates sapiente omnis et odio dolorem.</h2>
+					</div>
+				</div>
+
+				<div class="item">
+					<div class="d-flex columns-2 gap-50">
+
+						<div class="item">
+							<div class="text-wrap">
+								<h5>Address</h5>
+								<ul>
+									<li>742 Evergreen Terrace,<br />
+                    Springfield, IL 62704,<br />
+                    United States</li>
+								</ul>
+							</div>
+						</div>
+
+						<div class="item">
+							<div class="text-wrap">
+								<h5>Contact Details</h5>
+								<ul>
+									<li><a href="mailto:masvel17@gmail.com">masvel17@gmail.com</a></li>
+									<li><a href="tel:+380633734047">+380633734047</a></li>
+								</ul>
+							</div>
+						</div>
+
+					</div>
+				</div>
+			</div>
+			<div class="content-bottom d-flex justify-between align-center gap-50">
+
+				<div class="text-wrap">
+					<ul class="d-flex gap-25">
+						<li><a href="#">Terms Of Use</a></li>
+						<li><a href="#">Privacy Policy</a></li>
+						<li><a href="#">Refund Policy</a></li>
+					</ul>
+				</div>
+
+				<div class="text-wrap">
+					<p><span class="text-white">Kopan.dev</span> &copy; 2026. All Rights Reserved.</p>
+				</div>
+
+			</div>
+		</div>
+	</div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script type="text/javascript" src="js/script.js"></script>
+
+</body>
+</html>
